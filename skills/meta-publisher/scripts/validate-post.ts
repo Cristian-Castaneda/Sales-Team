@@ -7,7 +7,7 @@
 //     --platform "instagram" \
 //     --format "ig_reel" \
 //     --caption "Caption text here" \
-//     --media-path "/root/.openclaw/workspace/assets/videos/2025-06-01/job001/video-job001-v1.mp4"
+//     --media-path "workspace/<brand_id>/assets/videos/2025-06-01/job001/video-job001-v1.mp4"
 //
 //   # Text-only Facebook post:
 //   bun scripts/validate-post.ts --job-id job001 --platform facebook --format fb_post --caption "Hello!"

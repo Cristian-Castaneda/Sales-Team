@@ -6,11 +6,11 @@
 //     --job-id "camp001_post01" \
 //     --text "Final post text" \
 //     --type "image" \
-//     --media-path "/root/.openclaw/workspace/assets/images/2025-06-01/job001/image-job001-v1.png" \
+//     --media-path "workspace/<brand_id>/assets/images/2025-06-01/job001/image-job001-v1.png" \
 //     --hashtags "#fintech #latam"
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, getWorkspaceRoot, getToday } from "./lib/linkedin-org.ts";
 import { mkdirSync, existsSync, copyFileSync, writeFileSync } from "fs";

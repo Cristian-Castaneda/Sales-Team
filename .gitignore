@@ -26,7 +26,6 @@ dist/
 
 # Logs
 *.log
-logs/
 
 # SSH keys (in case someone drops one here by accident)
 *.pem

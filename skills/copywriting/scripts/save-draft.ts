@@ -12,7 +12,7 @@
 //   echo "content" | bun scripts/save-draft.ts --job-id abc123 --type tagline --file draft.md
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, writeWorkspaceFile, generateJobId, getToday } from "./lib/workspace.ts";
 import { readFileSync } from "fs";

@@ -9,7 +9,7 @@
 //   bun scripts/read-brief.ts --type icp
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, readWorkspaceFile, findLatestInWorkspace, getWorkspaceRoot } from "./lib/workspace.ts";
 import { existsSync, readdirSync } from "fs";

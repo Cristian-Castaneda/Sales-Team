@@ -1,3 +1,9 @@
+## Runtime: Claude Code
+## Brand: must be declared at task start — ask operator if not provided
+## Outputs: workspace/<brand_id>/daily/<date>/
+## Logs: logs/<brand_id>/<date>.log
+## Never publish automatically — all posts require operator approval
+
 # Workflow: Daily 5 Organic Posts (LinkedIn + Meta)
 id: daily_5_posts
 status: active

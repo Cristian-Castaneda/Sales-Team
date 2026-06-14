@@ -12,7 +12,7 @@
 //     --caption-ideas "Optional caption idea 1 | Optional caption idea 2"
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, writeWorkspaceFile, getToday } from "./lib/workspace.ts";
 

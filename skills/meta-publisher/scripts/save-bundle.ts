@@ -11,7 +11,7 @@
 //     --hashtags "#fintech #latam"
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, getWorkspaceRoot, getToday } from "./lib/meta-graph.ts";
 import { mkdirSync, existsSync, copyFileSync, writeFileSync } from "fs";

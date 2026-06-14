@@ -3,9 +3,10 @@
 import { mkdirSync, existsSync, readFileSync, writeFileSync } from "fs";
 import { join, dirname } from "path";
 
-/** Get the OpenClaw workspace root. Defaults to ~/.openclaw/workspace */
+/** Get the workspace root. Path: workspace/<brand_id> resolved from repo root */
 export function getWorkspaceRoot(): string {
-  return process.env.OPENCLAW_WORKSPACE ?? join(process.env.HOME ?? "/root", ".openclaw", "workspace");
+  // Workspace path: workspace/<brand_id> resolved from repo root
+  return process.env.WORKSPACE_ROOT ?? join(process.cwd(), "workspace");
 }
 
 /** Return today's date as YYYY-MM-DD. */

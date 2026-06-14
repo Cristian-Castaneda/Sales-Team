@@ -1,17 +1,17 @@
 ---
 name: skill-builder
 description: >
-  Use this skill whenever the user wants to CREATE, BUILD, DESIGN, or GENERATE a new OpenClaw skill.
+  Use this skill whenever the user wants to CREATE, BUILD, DESIGN, or GENERATE a new skill.
   Trigger for any mention of: "build a skill", "create a skill", "make a skill", "new skill for",
   "write a skill that", "I need a skill to", "add a skill", "skill for posting", "skill for sending",
-  "skill for reading", "skill for automating", or any workflow the user wants to automate inside OpenClaw.
+  "skill for reading", "skill for automating", or any workflow the user wants to automate.
   This skill uses Claude claude-sonnet-4-6 to generate all skill files.
 ---
 
-# Skill Builder — Builds Other OpenClaw Skills
+# Skill Builder — Builds New Skills
 
 This meta-skill interviews the user about a desired workflow, then generates a complete,
-ready-to-install OpenClaw skill using the Claude API (claude-sonnet-4-6).
+ready-to-install skill using the Claude API (claude-sonnet-4-6).
 
 ## Environment Requirements
 
@@ -44,7 +44,7 @@ Once requirements are clear, run:
 ```bash
 bun scripts/generate-skill.ts \
   --description "Full description of what the skill should do" \
-  --out "/root/.openclaw/generated-skills"
+  --out "./generated-skills"
 ```
 
 The script calls Claude claude-sonnet-4-6 with the full OpenClaw skill specification
@@ -52,18 +52,13 @@ and outputs a complete skill folder ready to install.
 
 ### Step 3 — Review and commit to repo
 
-The generated skill appears in `~/.openclaw/generated-skills/skill-name/` on the VPS.
+The generated skill appears in `generated-skills/skill-name/`.
 
-From your Mac, pull it down:
-```bash
-scp -r root@72.61.58.110:/root/.openclaw/generated-skills/skill-name ~/Sales-Team/skills/
-```
-
-Review the files, commit, and push. Then on the VPS run `deploy-pull` to install.
+Review the files, then move the folder into `skills/`, commit, and push to the repo.
 
 If the skill has a setup script:
 ```bash
-docker compose -f /opt/openclaw-deploy/docker-compose.yml exec openclaw bash skills/skill-name/scripts/setup.sh
+bash skills/skill-name/scripts/setup.sh
 ```
 
 ### Step 4 — Confirm to User
@@ -87,7 +82,7 @@ Tell the user:
 
 ## Notes
 
-- Generated skills always follow the standard OpenClaw structure
+- Generated skills always follow the standard structure (SKILL.md + scripts/ + lib/)
 - All scripts are TypeScript, run with Bun
 - Shared logic always goes in `scripts/lib/`
 - The generator uses claude-sonnet-4-6 for highest quality output

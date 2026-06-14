@@ -9,7 +9,7 @@
 //   bun scripts/read-inputs.ts --type all
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, readWorkspaceFile, findLatestCampaign } from "./lib/workspace.ts";
 

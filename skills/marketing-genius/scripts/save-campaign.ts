@@ -11,7 +11,7 @@
 //   cat campaigns.md | bun scripts/save-campaign.ts --campaign-id camp001 --file campaigns.md
 //
 // Environment variables:
-//   OPENCLAW_WORKSPACE — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, writeWorkspaceFile, generateCampaignId, getToday } from "./lib/workspace.ts";
 import { readFileSync } from "fs";

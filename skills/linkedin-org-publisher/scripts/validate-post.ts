@@ -6,7 +6,7 @@
 //     --job-id "camp001_post01" \
 //     --text "Post text here" \
 //     --type "image" \
-//     --media-path "/root/.openclaw/workspace/assets/images/2025-06-01/job001/image-job001-v1.png"
+//     --media-path "workspace/<brand_id>/assets/images/2025-06-01/job001/image-job001-v1.png"
 //
 //   # Text-only (no media):
 //   bun scripts/validate-post.ts --job-id job001 --text "Hello!" --type text_only

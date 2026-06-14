@@ -20,7 +20,7 @@
 // Environment variables:
 //   LINKEDIN_ORG_ACCESS_TOKEN — OAuth token with w_organization_social scope
 //   LINKEDIN_ORG_URN          — urn:li:organization:XXXXXXXX
-//   OPENCLAW_WORKSPACE        — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import { parseArgs, requireArg, optionalArg, createOrgPost, getWorkspaceRoot, getToday, type MediaType } from "./lib/linkedin-org.ts";
 import { readFileSync, existsSync, writeFileSync } from "fs";

@@ -22,7 +22,7 @@
 // Environment variables:
 //   ANTHROPIC_API_KEY   — required for anthropic provider
 //   BROWSER_URL         — Chromium/Browserless URL (default: http://browser:3000)
-//   OPENCLAW_WORKSPACE  — workspace root (default: ~/.openclaw/workspace)
+//   Workspace path: workspace/<brand_id> resolved from repo root
 
 import {
   parseArgs,
